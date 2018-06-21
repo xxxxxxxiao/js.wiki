@@ -26,9 +26,11 @@
 * 项目：制作函数用来画鱼缸里的鱼
 
 8. if语句 
-* 球在画布中来回运动
+* 通过让球在画布中来回运动引入
+* 练习：通过鼠标交互，制作一个可以画画的画笔
 * 逻辑符号 球在四个格子活动 球所在的格子变色
 * else/else if 改变球的颜色 random
+* 练习：制作按钮（在按钮上点击会变色） 
 * proj：制作一个随机生成答案的程序
 
 9. debugging
@@ -38,8 +40,9 @@
   1. What do I want to repeat? 
   2. What do I want to change each time? 
   3. How long should we repeat?
-* 重复画气球（while）
+* 练习：制作尺子；重复画气球（while）
 * 对比while来介绍for loop
+* 练习：制作格子本
 * 循环嵌套，如何把一个物品（钻石）填满整张图，解释时可以把物品替换为数字
 * 作业：装饰房子，（自带图片库）
 
