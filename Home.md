@@ -16,4 +16,20 @@
   1. What do I want to repeat? 
   2. What do I want to change each time? 
   3. How long should we repeat?
-* 重复画气球
+* 重复画气球（while）
+* 对比while来介绍for loop
+* 循环嵌套，如何把一个物品（钻石）填满整张图，解释时可以把物品替换为数字
+* 作业：装饰房子，（自带图片库）
+
+# 写简洁的代码, Comments
+
+# Array
+* 结合loop
+* 增加气球（array的添加）
+* 作业：下雨
+
+# Object
+
+
+# 总
+* 智能易懂的错误提示
